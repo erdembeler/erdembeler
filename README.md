@@ -58,14 +58,6 @@ I don’t just write code; I design and ship end-to-end digital products from sc
 
 ---
 
-### 📊 Contribution Matrix
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/erdembeler/erdembeler/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
-</p>
-
----
-
 ### 📫 Let's Connect
 - 📧 **Email:** [erdembeler@hotmail.com](mailto:erdembeler@hotmail.com)
 
